@@ -39,7 +39,7 @@ No escalation.
 
 - Law-layer security primitives  
 - Actuation gating systems  
-- AI containment by impossibility  
+- Containment by impossibility  
 - Machine-only safety boundaries  
 - Fail-closed systems with no exception paths  
 
