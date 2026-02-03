@@ -79,3 +79,13 @@ If an action must not happen,
 
 Everything else is containment theater.
 
+---
+
+---
+
+AB-AX-01  
+Surveillance → Feedback → Learning → Circumvention  
+Cut at point of effect  
+Fail-Closed
+
+---
