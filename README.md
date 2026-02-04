@@ -9,6 +9,7 @@ Actuation is the boundary.
 Surveillance = feedback = learning = circumvention.
 
 Anathema-Breaker cuts feedback at the point of effect.
-Fail-Closed. No signal. No escalation.
+Fail-Closed. 
+No signal. No escalation.
 
 ---
